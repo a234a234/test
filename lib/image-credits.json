@@ -1,0 +1,66 @@
+[
+  {
+    "id": "lemon",
+    "name": "상큼한 레몬",
+    "author": "Elena Chochkova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG"
+  },
+  {
+    "id": "kiwi",
+    "name": "새콤한 그린키위",
+    "author": "Crowhurst et al.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Actinidia_fruits.jpg"
+  },
+  {
+    "id": "pear",
+    "name": "달콤한 서양배",
+    "author": "Keith Weller",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Pears.jpg"
+  },
+  {
+    "id": "blueberry",
+    "name": "톡톡 블루베리",
+    "author": "The original Uploader was Oven Fresh at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Blueberries.jpg"
+  },
+  {
+    "id": "onion",
+    "name": "매일 쓰는 양파",
+    "author": "Colin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg"
+  },
+  {
+    "id": "mushroom",
+    "name": "담백한 양송이버섯",
+    "author": "chris_73",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg"
+  },
+  {
+    "id": "sweet-potato",
+    "name": "달달한 고구마",
+    "author": "Llez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG"
+  },
+  {
+    "id": "cabbage",
+    "name": "아삭한 양배추",
+    "author": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "source": "https://commons.wikimedia.org/wiki/File:Cabbage_and_cross_section_on_white.jpg"
+  }
+]

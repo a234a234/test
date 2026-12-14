@@ -2,3 +2,6 @@ node_modules/
 .next/
 out/
 .env*
+
+integration-results.json
+integration-failure.html

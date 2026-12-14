@@ -85,5 +85,69 @@
     "category": "vegetable",
     "unit": "1개",
     "price": 1800
+  },
+  {
+    "id": "lemon",
+    "name": "상큼한 레몬",
+    "category": "fruit",
+    "unit": "1개",
+    "price": 1300,
+    "tag": "NEW"
+  },
+  {
+    "id": "kiwi",
+    "name": "새콤한 그린키위",
+    "category": "fruit",
+    "unit": "1팩 · 4개",
+    "price": 4800,
+    "tag": "NEW"
+  },
+  {
+    "id": "pear",
+    "name": "달콤한 서양배",
+    "category": "fruit",
+    "unit": "1개",
+    "price": 3200,
+    "tag": "NEW"
+  },
+  {
+    "id": "blueberry",
+    "name": "톡톡 블루베리",
+    "category": "fruit",
+    "unit": "1팩 · 125g",
+    "price": 5900,
+    "tag": "NEW"
+  },
+  {
+    "id": "onion",
+    "name": "매일 쓰는 양파",
+    "category": "vegetable",
+    "unit": "1개",
+    "price": 900,
+    "tag": "NEW"
+  },
+  {
+    "id": "mushroom",
+    "name": "담백한 양송이버섯",
+    "category": "vegetable",
+    "unit": "1팩 · 200g",
+    "price": 2800,
+    "tag": "NEW"
+  },
+  {
+    "id": "sweet-potato",
+    "name": "달달한 고구마",
+    "category": "vegetable",
+    "unit": "1봉 · 500g",
+    "price": 3900,
+    "tag": "NEW"
+  },
+  {
+    "id": "cabbage",
+    "name": "아삭한 양배추",
+    "category": "vegetable",
+    "unit": "1통",
+    "price": 3500,
+    "tag": "NEW"
   }
 ]

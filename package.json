@@ -4,9 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "build": "node scripts/prepare-assets.cjs && next build",
+    "start": "node scripts/serve.cjs",
+    "lint": "eslint",
+    "test:integration": "node scripts/integration.cjs"
   },
   "dependencies": {
     "next": "16.4.5",
