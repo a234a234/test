@@ -1,0 +1,3 @@
+import Link from "next/link";
+export const metadata={title:"브랜드 소개 | PLUMP"};
+export default function About(){return <><section className="editorial"><div className="editorial-photo"><img src="/assets/tomato.jpg" alt="신선한 토마토"/><span>LESS FUSS.<br/>MORE FLAVOR.</span></div><div className="editorial-text"><p className="eyebrow">THE PLUMP WAY</p><h2>잘 먹는 일에<br/>거창한 이유는<br/>필요 없으니까.</h2><p>빨갛게 익은 토마토 하나, 아삭한 사과 한 입.<br/>작은 선택이 오늘의 식탁을 바꿉니다.</p><Link href="/products/">오늘의 상품 보기</Link></div></section><section className="service-strip"><div><strong>JUST ENOUGH.</strong><p>원하는 만큼, 상품당 1~99개.</p></div><div><strong>ON THE HOUSE.</strong><p>30,000원 이상 무료배송.</p></div><div><strong>RIGHT HERE.</strong><p>장바구니는 브라우저에 자동 저장됩니다.</p></div></section></>}
